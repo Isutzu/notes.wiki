@@ -8,7 +8,7 @@ Running the command `ssh-keygen` in the terminal will create in the .ssh firecto
 **authorized_keys** file is located in the server(remote) machine and contains the public keys of the clients that have stablished a connection
 
 ### Connecting to Server without entering a password
-To connect to a server without entering the password every time just copy the your public key (id_rsa.pub)  in the authorized_keys file of the remote server . If the file does not exists just create it.
+To connect to a server without entering the password every time just copy the your public key (id_rsa.pub)  in the authorized_keys file of the remote server . If the file does not exists just create it. [Video demo - learnCode.academy youtube channel](https://youtu.be/DbPDraCYju8)
 
 ### Resources
 - [setting ssh passphrases](https://help.github.com/articles/working-with-ssh-key-passphrases/)
@@ -20,7 +20,6 @@ To connect to a server without entering the password every time just copy the yo
 - [known_hosts and authorized_keys](https://unix.stackexchange.com/questions/42643/ssh-key-based-authentication-known-hosts-vs-authorized-keys)
 - [difference between known_hosts and authorized_keys](https://security.stackexchange.com/questions/20706/what-is-the-difference-between-authorized-keys-and-known-hosts-file-for-ssh)
 
-- [Video demo: learnCode.academy youtube channel](https://youtu.be/DbPDraCYju8)
 
 - [Understanding the SSH Encryption and Connection Process](https://www.digitalocean.com/community/tutorials/understanding-the-ssh-encryption-and-connection-process#how-does-ssh-work)
 
