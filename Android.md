@@ -1,3 +1,3 @@
 ## Android certification notes
 
-![]("images/images/android_logo.png?raw=true")
+![]("images/android_logo.png?raw=true")
