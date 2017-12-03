@@ -43,6 +43,8 @@ Contains the declarations of all your app components(activities, services, conte
 **Declaring Android version**:
 This values will be overwritten if they are specified in the gradle file.
 
-``<uses-sdk
+```
+<uses-sdk
     android:minSdkVersion="14"
-    android:targetSdkVersion="19"/>``
+    android:targetSdkVersion="19"/>
+```
