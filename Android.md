@@ -16,14 +16,20 @@ while packaging the app).
 --
 Contains the declarations of all your app components(activities, services, content providers, notification). Before the Android system start a component it checks in the manifest file what components you are using. They must be specified in the manifest file so your app can start them.
 
+
 **default attributes**
-1. ``android:allowBackup="true"``
 
-2. ``android:icon="@mipmap/ic_luncher" ``
+```
+1. android:allowBackup="true"
 
-3. ``android:label="@string/app_name" ``
+2. android:icon="@mipmap/ic_luncher"
 
-4. ``android:theme=@style/AppTheme""  ``
+3. android:label="@string/app_name"
+
+4. android:theme="@style/AppTheme"
+
+```
+
 
 
 1. It makes a backup of the app user settings . For example when the user switch to a new phone it will keep the configuration. By default is set to true on Api level 23 (Android 6.0) and higher.
