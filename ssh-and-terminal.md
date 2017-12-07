@@ -34,3 +34,27 @@ To connect to a server without entering the password every time just copy the yo
 on Mac open the .bash_profile in the home directory and add the PS1 shell variable. PS1 variable controls the prompt and it is configured before accepting any commands
 
 - [Youtube video tutorial from Corey Schafer ](https://youtu.be/LXgXV7YmSiU)
+<br/>
+
+## Xcode
+
+ it is a package that contains Apple developer tools.It also contains the gcc compiler which allows to prepare open source software to use in our computer. For example, when installing Ruby we will need the gcc compiler to be installed
+
+ **homebrew** open software for managing open software on mac.
+
+## UNIX symbolic and hard links
+
+ A hard link points to the same file from a different location.  and different name
+
+
+ - use symbolic links to make a shorcut to  a long directory path
+
+`ln -s /path/to/file /path/to/link`
+
+ [symbolic and hard links](https://www.lifewire.com/create-symbolic-links-ln-command-4059723)
+
+ [what are symbolic and hard links](https://www.lifewire.com/what-are-hard-links-2190041)
+
+Shorcut keys
+--
+`` cmd+k `` :clear screen.
